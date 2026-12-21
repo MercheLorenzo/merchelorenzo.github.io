@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mercedes Lorenzo Aragón | Desarrolladora full stack</title>
+  <meta name="description" content="Portfolio de Mercedes Lorenzo Aragón, desarrolladora full stack en Granada. Proyectos de backend y cloud con Python, FastAPI, AWS y Azure. Experiencia, formación y CV.">
+  <meta name="author" content="Mercedes Lorenzo Aragón">
+  <meta name="theme-color" content="#090c19">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://merchelorenzo.github.io/assets/granada.jpg">
+  <meta property="og:image:alt" content="La Alhambra de Granada al anochecer desde una terraza con un portátil.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Mercedes Lorenzo Aragón · Desarrollo full stack">
+  <meta property="og:description" content="Desarrollo de software, backend y cloud desde Granada. Mis proyectos, mi experiencia y mi CV en español e inglés.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/granada.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="code" viewBox="0 0 34 26"><path d="M9 6 2 13l7 7M25 6l7 7-7 7M20.5 2l-7 22" stroke-width="2.8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6.5 7.8 5.7a2 2 0 0 0 2.4 0L21 6.5"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2.5H6A2 2 0 0 0 4 4.5v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11z"/><path d="M13 2.5v6h6.5M8.2 12.5h7.6m-7.6 4h5.4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.1-8 12-8 12S4 15.1 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .67C5.59.67.4 5.87.4 12.28c0 5.13 3.32 9.48 7.94 11.02.58.1.79-.25.79-.56l-.01-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.38.98.11-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11.07 11.07 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.15v3.16c0 .31.2.67.8.56a11.62 11.62 0 0 0 7.92-11.02C23.63 5.87 18.42.67 12 .67Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.3 1h17.4A2.3 2.3 0 0 1 23 3.3v17.4a2.3 2.3 0 0 1-2.3 2.3H3.3A2.3 2.3 0 0 1 1 20.7V3.3A2.3 2.3 0 0 1 3.3 1ZM6.2 4.05a1.94 1.94 0 1 0 0 3.88 1.94 1.94 0 0 0 0-3.88ZM4.52 9.4v10.31h3.39V9.4Zm5.53 0v10.31h3.41v-5.3c0-1.39.27-2.71 1.98-2.71 1.69 0 1.71 1.56 1.71 2.8v5.21h3.37v-5.86c0-2.87-.63-4.77-3.95-4.77-1.54 0-2.67.84-3.19 1.67V9.4Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.3 9.3 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5.5h20M2 12h20M2 18.5h20"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l2.5 3h8.4A2 2 0 0 1 22 9v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path d="M2.3 10.4h19.4"/></symbol>
+    <symbol id="work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12c6 3 14 3 20 0M12 13v3"/></symbol>
+    <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4.5"/><path d="M3 21v-1a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v1"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5v-.5c0-1-.9-2-2-2h-9c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2H5"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5ZM5 11v6q7 5 14 0v-6m3-1v6"/></symbol>
+  </svg>
+  <a class="skip" href="#contenido" data-en="Skip to content">Saltar al contenido</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#inicio"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>MercheLorenzo</a>
+      <nav id="nav" aria-label="Principal" data-en-label="Main">
+        <a href="#inicio" aria-current="location" data-en="Home">Inicio</a>
+        <a href="#proyectos" data-en="Projects">Proyectos</a>
+        <a href="#experiencia" data-en="Experience">Experiencia</a>
+        <a href="#sobre-mi" data-en="About me">Sobre mí</a>
+        <a href="#contacto" data-en="Contact">Contacto</a>
+      </nav>
+      <div class="tools">
+        <div class="langs" role="group" aria-label="Idioma" data-en-label="Language">
+          <button type="button" lang="es" aria-label="Español" aria-pressed="true" data-lang="es">ES</button>
+          <button type="button" lang="en" aria-label="English" aria-pressed="false" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="iconBtn" id="theme" aria-label="Usar tema claro">
+          <svg class="icon" aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+        <button type="button" class="iconBtn" id="navToggle" aria-label="Menú" data-en-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section id="inicio" class="hero" aria-labelledby="nombre">
+      <div class="landscape"></div>
+      <div class="wrap">
+        <div class="intro">
+          <div class="profile">
+            <img class="avatar" src="assets/mercedes.png" width="84" height="84" alt="Mercedes Lorenzo Aragón" fetchpriority="high">
+            <div class="meta">
+              <span class="available" data-en="Open to internships">Disponible para prácticas</span>
+              <span class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-en="Granada, Spain">Granada, España</span></span>
+            </div>
+          </div>
+          <h1 id="nombre">Mercedes Lorenzo<span aria-hidden="true">.</span></h1>
+          <p class="role" data-en="Full-stack developer">Desarrolladora full stack</p>
+          <p class="summary" data-en="I build APIs in Python and deploy applications on AWS and Azure. I’m pursuing a master’s in Computer Engineering at the University of Granada.">Desarrollo APIs con Python y despliego aplicaciones en AWS y Azure. Estudio el Máster en Ingeniería Informática en la Universidad de Granada.</p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:merchelorenzo4@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span data-en="Contact me">Contactar</span></a>
+            <a class="btn secondary cv" href="cv/Mercedes-Lorenzo-Aragon-ES.pdf" download><svg class="icon" aria-hidden="true"><use href="#file"/></svg><span data-en="Download CV">Descargar CV</span></a>
+            <div class="social">
+              <a href="https://github.com/MercheLorenzo" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              <a href="https://www.linkedin.com/in/mercedeslorenzo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="proyectos" aria-labelledby="tit-proyectos">
+      <div class="section-top">
+        <h2 id="tit-proyectos"><svg class="icon" aria-hidden="true"><use href="#folder"/></svg><span data-en="Featured projects">Proyectos destacados</span></h2>
+        <a class="quiet" href="https://github.com/MercheLorenzo?tab=repositories" rel="noopener noreferrer" target="_blank"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="More on GitHub">Más en GitHub</span></a>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="art"><img src="assets/migaraje.webp" alt="" width="1774" height="887"></div>
+          <div class="cardText">
+            <h3>MiGaraje</h3>
+            <p data-en="Track vehicle costs and maintenance history, with reminders based on time or mileage.">Historial de mantenimiento, gastos y avisos de revisión por fecha o kilometraje para cada vehículo.</p>
+            <ul class="tags"><li>FastAPI</li><li>AWS</li><li>Terraform</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="garage" aria-label="Ver detalles de MiGaraje" data-en-label="View MiGaraje details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img src="assets/facturanube.webp" alt="" width="1774" height="887"></div>
+          <div class="cardText">
+            <h3>FacturaNube</h3>
+            <p data-en="A small business invoicing app that calculates VAT, generates PDFs and emails them to customers.">Facturación para pequeños negocios con cálculo de IVA, generación de PDF y envío por correo.</p>
+            <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>Netlify</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="invoice" aria-label="Ver detalles de FacturaNube" data-en-label="View FacturaNube details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img src="assets/smartbuilding.webp" alt="" width="1774" height="887"></div>
+          <div class="cardText">
+            <h3>Smart Building</h3>
+            <p data-en="A model that links rooms to IoT sensors and uses CO₂ readings to identify where ventilation is needed.">Modelo que relaciona salas y sensores IoT para detectar cuándo hace falta ventilar según los niveles de CO₂.</p>
+            <ul class="tags"><li>OWL 2</li><li>SPARQL</li><li>Python</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="building" aria-label="Ver detalles de Smart Building" data-en-label="View Smart Building details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap block" id="experiencia" aria-labelledby="tit-experiencia">
+      <h2 id="tit-experiencia"><svg class="icon" aria-hidden="true"><use href="#work"/></svg><span data-en="Work experience">Experiencia profesional</span></h2>
+      <div class="experience split">
+        <div>
+          <h3>Nomia Energy</h3>
+          <p class="period" data-en="Sep 2024 – Mar 2025">Sept. 2024 – Mar. 2025</p>
+        </div>
+        <div>
+          <h3 data-en="Full-stack developer intern">Desarrolladora full stack en prácticas</h3>
+          <p data-en="I migrated the company’s API from Node.js to Python with FastAPI and connected it to the web interface. I packaged each service in Docker, connected the backend to MongoDB and deployed it on Microsoft Azure.">Migré la API de la empresa de Node.js a Python con FastAPI y la conecté a la interfaz web. Preparé un contenedor Docker para cada servicio, conecté el backend con MongoDB y lo desplegué en Microsoft Azure.</p>
+          <p data-en="I also integrated Azure AI APIs so the application could offer a conversational assistant.">También integré las APIs de IA de Azure para que la aplicación pudiera ofrecer un asistente conversacional.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>MongoDB</li><li>Docker</li><li>Azure</li></ul>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="sobre-mi" aria-labelledby="tit-about">
+      <h2 id="tit-about"><svg class="icon" aria-hidden="true"><use href="#user"/></svg><span data-en="About me">Sobre mí</span></h2>
+      <div class="about split">
+        <div>
+          <p data-en="I’m Mercedes Lorenzo Aragón, a computer science graduate from Granada. I enjoy both sides of building software, from designing an API to working out how to release a new version while people are still using it.">Soy Mercedes Lorenzo Aragón, ingeniera informática de Granada. Me gusta tanto diseñar una API como resolver qué pasa después, cuando toca actualizar la aplicación mientras hay gente usándola.</p>
+          <p data-en="That question led me to test what would happen if a MiGaraje deployment failed. I deliberately triggered an error and watched the previous version take over automatically, while I monitored the service from outside.">Esa curiosidad me llevó a probar qué pasaría si fallara un despliegue de MiGaraje. Provocé un error a propósito y comprobé que el sistema recuperaba la versión anterior mientras la aplicación seguía respondiendo.</p>
+          <p data-en="I worked in English on three Erasmus+ exchanges and took part in the 2024 summer programme at the University of Science and Technology of China.">He trabajado en inglés en tres intercambios Erasmus+ y en 2024 participé en el programa de verano de la Universidad de Ciencia y Tecnología de China.</p>
+        </div>
+        <div class="education">
+          <h3><svg class="icon" aria-hidden="true"><use href="#cap"/></svg><span data-en="Education">Formación</span></h3>
+          <div class="degree">
+            <div class="period" data-en="2026 – Present">2026 – Actualidad</div>
+            <strong data-en="Master’s in Computer Engineering">Máster en Ingeniería Informática</strong>
+            <span data-en="University of Granada">Universidad de Granada</span>
+          </div>
+          <div class="degree">
+            <div class="period">2020 – 2025</div>
+            <strong data-en="Bachelor’s in Computer Science">Grado en Ingeniería Informática</strong>
+            <span data-en="University of Granada">Universidad de Granada</span>
+          </div>
+          <h3 class="languages" data-en="Languages">Idiomas</h3>
+          <p data-en="Native Spanish, English B2, French B1 and intermediate Mandarin Chinese.">Español nativo, inglés B2, francés B1 y chino mandarín intermedio.</p>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" aria-labelledby="tit-contacto">
+      <div class="wrap">
+        <h2 id="tit-contacto" data-en="Let’s talk">¿Hablamos?</h2>
+        <p data-en="I’m looking for a master’s internship in software development, backend engineering or cloud infrastructure.">Busco prácticas de máster en desarrollo de software, backend o infraestructura cloud.</p>
+        <div class="email">
+          <a href="mailto:merchelorenzo4@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>merchelorenzo4@gmail.com</a>
+          <button type="button" class="iconBtn" id="copyEmail" aria-label="Copiar correo" data-en-label="Copy email address">
+            <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <span id="feedback" role="status"></span>
+        </div>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/mercedeslorenzo/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <a href="https://github.com/MercheLorenzo" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a class="cv" href="cv/Mercedes-Lorenzo-Aragon-ES.pdf" download><svg class="icon" aria-hidden="true"><use href="#file"/></svg><span data-en="Download CV">Descargar CV</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Mercedes Lorenzo Aragón</span>
+      <a href="#inicio" data-en="Back to top">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <!-- Cada ficha incluye un ejemplo concreto del trabajo realizado. -->
+  <dialog id="garage" aria-labelledby="tit-garage">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Master’s project · 2026">Proyecto de máster · 2026</span>
+      <h2 id="tit-garage">MiGaraje</h2>
+      <p data-en="A driver can record garage visits and see which maintenance tasks are coming up by date or mileage. I built six FastAPI microservices and centralised authentication and role-based permissions in an API gateway.">Cada conductor puede registrar las visitas al taller y consultar qué revisiones se acercan por fecha o kilometraje. Desarrollé seis microservicios con FastAPI y centralicé la autenticación y los permisos por rol en un API gateway.</p>
+      <h3 data-en="What if a release fails?">¿Qué ocurre si falla una actualización?</h3>
+      <p data-en="I automated blue-green deployments to AWS with GitHub Actions and Terraform. The new version runs alongside the previous one until it passes the health checks. If it fails after the switch, Nginx routes traffic back.">Automaticé los despliegues blue-green en AWS con GitHub Actions y Terraform. La versión nueva convive con la anterior hasta superar las pruebas de salud. Si falla después del cambio, Nginx vuelve a dirigir el tráfico a la anterior.</p>
+      <p class="result" data-en="I recorded 2,038 successful availability checks across two tests, one during a release and one during an automatic rollback.">Registré 2.038 comprobaciones de disponibilidad sin errores entre dos pruebas, una de despliegue y otra de reversión automática.</p>
+      <a class="btn primary" href="https://github.com/MercheLorenzo/MiGaraje" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code on GitHub">Ver código en GitHub</span></a>
+    </div>
+  </dialog>
+  <dialog id="invoice" aria-labelledby="tit-invoice">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Personal project · 2026">Proyecto personal · 2026</span>
+      <h2 id="tit-invoice">FacturaNube</h2>
+      <p data-en="I built a JavaScript app for small businesses to create and send invoices in one place. It calculates VAT and generates the final PDF from the invoice items. I deployed the web interface on Netlify.">Desarrollé una aplicación en JavaScript para que un pequeño negocio pueda crear y enviar sus facturas desde la misma web. A partir de las líneas de la factura, calcula el IVA y genera el PDF. Publiqué la interfaz en Netlify.</p>
+      <h3 data-en="Keeping customer records separate">Cómo separé los datos de cada negocio</h3>
+      <p data-en="I used Supabase Auth and row-level security in PostgreSQL so each user can only access their own customers and invoices.">Usé Supabase Auth y configuré políticas de seguridad por fila en PostgreSQL para que cada usuario solo tenga acceso a sus clientes y facturas.</p>
+      <p class="result" data-en="A Supabase Edge Function sends the PDF through Resend, keeping the email service key out of the browser.">Una función de Supabase envía el PDF a través de Resend. Así la clave del servicio de correo queda fuera del navegador.</p>
+      <ul class="tags"><li>JavaScript</li><li>PostgreSQL</li><li>Supabase</li><li>Netlify</li><li>Resend</li></ul>
+    </div>
+  </dialog>
+  <dialog id="building" aria-labelledby="tit-building">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Master’s project · 2026">Proyecto de máster · 2026</span>
+      <h2 id="tit-building">Smart Building</h2>
+      <p data-en="I designed an OWL 2 ontology in Protégé to connect rooms, sensors, readings and actuators. This gives software services a common way to interpret data from different devices.">Diseñé una ontología OWL 2 en Protégé que conecta salas, sensores, lecturas y actuadores. Con este modelo, distintos servicios pueden interpretar los datos de dispositivos diferentes de la misma forma.</p>
+      <h3 data-en="Which room needs ventilation?">¿Qué sala necesita ventilación?</h3>
+      <p data-en="I used a SWRL rule to match CO₂ readings with available ventilation equipment. I queried the model with SPARQL and used Python and SHACL to check for missing or invalid values.">Creé una regla SWRL que combina la lectura de CO₂ con la disponibilidad de un actuador de ventilación. Consulté el modelo con SPARQL y comprobé con Python y SHACL si faltaban datos o había valores incorrectos.</p>
+      <p class="result" data-en="In the test data, the rule flagged only room 101, which had a reading of 1,250 ppm and a ventilation actuator.">En los datos de prueba, la regla identificó únicamente la sala 101, que tenía una lectura de 1.250 ppm y un actuador de ventilación.</p>
+      <ul class="tags"><li>OWL 2</li><li>SPARQL</li><li>SWRL</li><li>SHACL</li><li>Python</li></ul>
+    </div>
+  </dialog>
+</body>
+</html>
