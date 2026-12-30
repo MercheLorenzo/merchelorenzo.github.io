@@ -1,6 +1,6 @@
 # Mercedes Lorenzo Aragón
 
-[Portfolio en español](https://merchelorenzo.github.io/?lang=es) · [Portfolio in English](https://merchelorenzo.github.io/?lang=en)
+[Portfolio en español](https://merchelorenzo.github.io/?lang=es) - [Portfolio in English](https://merchelorenzo.github.io/?lang=en)
 
 Soy desarrolladora full stack y curso el Máster en Ingeniería Informática en la Universidad de Granada. Me interesa cómo diseñar, desplegar y mantener aplicaciones en la nube.
 
@@ -12,7 +12,7 @@ Soy desarrolladora full stack y curso el Máster en Ingeniería Informática en 
 - [DSSShop](https://github.com/MercheLorenzo/DSSShop-Practica3) conecta una tienda Android con una API en Spring Boot y muestra los almacenes en un mapa.
 - **FacturaNube** permite generar facturas en PDF y enviarlas por correo desde una aplicación web.
 - **Smart Building** relaciona los datos de sensores IoT con las salas de un edificio para detectar necesidades de ventilación.
-- **TFG · Microservicios con Azure AI** integra traducción, análisis de sentimiento y descripción de imágenes en una interfaz web.
+- **TFG - Microservicios con Azure AI** integra traducción, análisis de sentimiento y descripción de imágenes en una interfaz web.
 
 ## Desarrollo
 
@@ -22,4 +22,4 @@ Los textos en español y sus traducciones están en `index.html`. La interfaz gu
 
 Las imágenes de los proyectos son ilustraciones. La fuente DM Sans se distribuye bajo la [SIL Open Font License](assets/fonts/OFL.txt).
 
-[LinkedIn](https://www.linkedin.com/in/mercedeslorenzo/) · [GitHub](https://github.com/MercheLorenzo)
+[LinkedIn](https://www.linkedin.com/in/mercedeslorenzo/) - [GitHub](https://github.com/MercheLorenzo)
