@@ -106,7 +106,34 @@
           </div>
         </article>
         <article class="card">
-          <div class="art"><img src="assets/facturanube.webp" alt="" width="1774" height="887"></div>
+          <div class="art"><img src="assets/cloudbursting.webp" alt="" width="1024" height="512" loading="lazy" decoding="async"></div>
+          <div class="cardText">
+            <h3>Cloud Bursting Lab</h3>
+            <p data-en="A hybrid cloud simulator that shows where requests go when a private cloud reaches capacity.">Simulador de nube híbrida que muestra cómo se reparte el tráfico cuando la nube privada llega a su límite.</p>
+            <ul class="tags"><li>Python</li><li>Docker Compose</li><li>HTTP</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="cloudbursting" aria-label="Ver detalles de Cloud Bursting Lab" data-en-label="View Cloud Bursting Lab details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img src="assets/ticketclaro.webp" alt="" width="1024" height="512" loading="lazy" decoding="async"></div>
+          <div class="cardText">
+            <h3>TicketClaro</h3>
+            <p data-en="A grocery receipt photo becomes an itemised shopping record with prices and monthly spending totals.">Una foto del ticket del supermercado se convierte en un registro de productos, precios y gasto mensual.</p>
+            <ul class="tags"><li>PWA</li><li>Tesseract.js</li><li>Supabase</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="ticketclaro" aria-label="Ver detalles de TicketClaro" data-en-label="View TicketClaro details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img src="assets/dssshop.webp" alt="" width="1024" height="512" loading="lazy" decoding="async"></div>
+          <div class="cardText">
+            <h3>DSSShop</h3>
+            <p data-en="A native Android electronics shop with a product catalogue, a persistent basket and a map of warehouse locations.">Tienda de informática para Android con catálogo, carrito persistente y un mapa de almacenes.</p>
+            <ul class="tags"><li>Android</li><li>Java</li><li>Spring Boot</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="dssshop" aria-label="Ver detalles de DSSShop" data-en-label="View DSSShop details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img src="assets/facturanube.webp" alt="" width="1774" height="887" loading="lazy" decoding="async"></div>
           <div class="cardText">
             <h3>FacturaNube</h3>
             <p data-en="A small business invoicing app that calculates VAT, generates PDFs and emails them to customers.">Facturación para pequeños negocios con cálculo de IVA, generación de PDF y envío por correo.</p>
@@ -115,12 +142,22 @@
           </div>
         </article>
         <article class="card">
-          <div class="art"><img src="assets/smartbuilding.webp" alt="" width="1774" height="887"></div>
+          <div class="art"><img src="assets/smartbuilding.webp" alt="" width="1774" height="887" loading="lazy" decoding="async"></div>
           <div class="cardText">
             <h3>Smart Building</h3>
             <p data-en="A model that links rooms to IoT sensors and uses CO₂ readings to identify where ventilation is needed.">Modelo que relaciona salas y sensores IoT para detectar cuándo hace falta ventilar según los niveles de CO₂.</p>
             <ul class="tags"><li>OWL 2</li><li>SPARQL</li><li>Python</li></ul>
             <button type="button" class="details" aria-haspopup="dialog" aria-controls="building" aria-label="Ver detalles de Smart Building" data-en-label="View Smart Building details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="card thesis">
+          <div class="art"><img src="assets/tfg-azure.webp" alt="" width="1360" height="680" loading="lazy" decoding="async"></div>
+          <div class="cardText">
+            <span class="thesis-label" data-en="Bachelor’s thesis">Trabajo de fin de grado</span>
+            <h3 data-en="Microservices with Azure AI">Microservicios con Azure AI</h3>
+            <p data-en="I integrated translation, sentiment analysis and image description into a web app using Azure AI services.">Integré traducción, análisis de sentimiento y descripción de imágenes en una aplicación web con servicios de IA de Azure.</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Flask</li></ul>
+            <button type="button" class="details" aria-haspopup="dialog" aria-controls="tfg-azure" aria-label="Ver detalles del TFG" data-en-label="View bachelor’s thesis details"><span data-en="View project">Ver proyecto</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
           </div>
         </article>
       </div>
@@ -226,6 +263,54 @@
       <p data-en="I used a SWRL rule to match CO₂ readings with available ventilation equipment. I queried the model with SPARQL and used Python and SHACL to check for missing or invalid values.">Creé una regla SWRL que combina la lectura de CO₂ con la disponibilidad de un actuador de ventilación. Consulté el modelo con SPARQL y comprobé con Python y SHACL si faltaban datos o había valores incorrectos.</p>
       <p class="result" data-en="In the test data, the rule flagged only room 101, which had a reading of 1,250 ppm and a ventilation actuator.">En los datos de prueba, la regla identificó únicamente la sala 101, que tenía una lectura de 1.250 ppm y un actuador de ventilación.</p>
       <ul class="tags"><li>OWL 2</li><li>SPARQL</li><li>SWRL</li><li>SHACL</li><li>Python</li></ul>
+    </div>
+  </dialog>
+  <dialog id="cloudbursting" aria-labelledby="tit-cloudbursting">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Master’s project · 2026">Proyecto de máster · 2026</span>
+      <h2 id="tit-cloudbursting">Cloud Bursting Lab</h2>
+      <p data-en="What happens when an online shop receives more orders than it can handle? I built a Python lab to replay the same traffic spike with and without extra capacity.">¿Qué pasa cuando una tienda recibe más pedidos de los que puede atender? Creé un laboratorio en Python para comparar el mismo pico de tráfico con y sin capacidad adicional.</p>
+      <h3 data-en="Two clouds on one computer">Dos nubes en un solo ordenador</h3>
+      <p data-en="I ran three local services with Docker Compose. The private cloud handles three requests at a time. When all three slots are busy, the gateway can route up to eight more requests to the simulated public cloud.">Con Docker Compose levanté tres servicios locales. La nube privada admite tres peticiones simultáneas. Cuando se ocupa la última plaza, la puerta de enlace puede enviar hasta ocho peticiones más a la nube pública simulada.</p>
+      <p class="result" data-en="The dashboard shows latency, HTTP errors and the moment traffic returns to the private cloud. Results can be exported to CSV to compare test runs.">El panel muestra la latencia, los errores HTTP y el momento en que el tráfico vuelve a la nube privada. Los resultados se pueden exportar a CSV para comparar las pruebas.</p>
+      <a class="btn primary" href="https://github.com/MercheLorenzo/CloudBurstingLab" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code on GitHub">Ver código en GitHub</span></a>
+    </div>
+  </dialog>
+  <dialog id="ticketclaro" aria-labelledby="tit-ticketclaro">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Personal project">Proyecto personal</span>
+      <h2 id="tit-ticketclaro">TicketClaro</h2>
+      <p data-en="A bank statement shows what I spent at the supermarket, but not how much each item cost. I built an installable web app that reads a receipt from a photo or an uploaded image and groups purchases by month.">El banco registra cuánto gasté en el supermercado, pero no cuánto pagué por cada producto. Creé una aplicación web instalable que permite fotografiar un ticket o subir una imagen y consultar las compras por mes.</p>
+      <h3 data-en="What if the scanner misreads a price?">¿Y si el lector se equivoca?</h3>
+      <p data-en="The app uses Tesseract.js to read the image in the browser. Before saving, users can review and correct the detected products, quantities and prices.">La aplicación procesa la imagen en el navegador con Tesseract.js. Antes de guardar la compra, se pueden revisar y corregir los productos, las cantidades y los precios detectados.</p>
+      <p class="result" data-en="Supabase makes the same records available on mobile and desktop. Users can also back up their history as JSON or save it to Google Drive.">Supabase permite consultar las compras desde el móvil y el ordenador. Para conservar una copia independiente, se puede exportar el historial en JSON o guardarlo en Google Drive.</p>
+      <a class="btn primary" href="https://github.com/MercheLorenzo/TicketClaro" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code on GitHub">Ver código en GitHub</span></a>
+    </div>
+  </dialog>
+  <dialog id="dssshop" aria-labelledby="tit-dssshop">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Master’s project · 2026">Proyecto de máster · 2026</span>
+      <h2 id="tit-dssshop">DSSShop</h2>
+      <p data-en="I extended a Spring Boot web shop to support a native Android client written in Java. I used Retrofit to call the API and Google Maps to show warehouse locations and directions.">Amplié el backend de una tienda web en Spring Boot para crear un cliente Android nativo en Java. Usé Retrofit para consultar la API y Google Maps para mostrar los almacenes y ofrecer indicaciones.</p>
+      <h3 data-en="What if an order is submitted twice?">¿Qué pasa si se envía dos veces un pedido?</h3>
+      <p data-en="The server identifies each request by user and request ID. If the phone retries after a connection drop, the server recognises the request and avoids creating a duplicate order.">El servidor identifica cada solicitud por usuario y por un código de petición. Si el móvil reintenta la misma operación tras un corte de conexión, el servidor reconoce el intento y evita crear un segundo pedido.</p>
+      <p class="result" data-en="The server also checks stock and calculates the final total. The shop processes test orders without taking real payments.">El servidor también comprueba las existencias y calcula el importe final. La tienda funciona con pedidos de prueba, sin cobros reales.</p>
+      <a class="btn primary" href="https://github.com/MercheLorenzo/DSSShop-Practica3" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span data-en="View code on GitHub">Ver código en GitHub</span></a>
+    </div>
+  </dialog>
+  <dialog id="tfg-azure" aria-labelledby="tit-tfg-azure">
+    <form method="dialog"><button class="iconBtn" aria-label="Cerrar" data-en-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="detail-body">
+      <span class="period" data-en="Bachelor’s thesis · 2025">Trabajo de fin de grado · 2025</span>
+      <h2 id="tit-tfg-azure" data-en="Microservices with Azure AI">Microservicios con Azure AI</h2>
+      <p data-en="For my computer science degree, I built a single web interface for several Azure AI services. Users can translate text, listen to it being read aloud or get a description of an image.">En mi TFG de Ingeniería Informática desarrollé una aplicación para usar varios servicios de inteligencia artificial de Azure desde una misma interfaz. El usuario puede traducir un texto, escuchar su lectura o pedir una descripción de una imagen.</p>
+      <h3 data-en="Connecting the web app to AI services">Cómo conecté la web con los servicios de IA</h3>
+      <p data-en="I built the backend in Python with FastAPI and the web interface with Flask. I packaged each component in its own Docker container and connected the backend to MongoDB.">Implementé el backend en Python con FastAPI y la interfaz web con Flask. Separé ambos componentes en contenedores Docker y conecté el backend a MongoDB.</p>
+      <p class="result" data-en="For example, when a user uploads a photo, the app sends it to Azure’s vision service and displays the description on the same page.">Por ejemplo, al subir una fotografía, la aplicación envía la imagen al servicio de visión de Azure y devuelve la descripción en la propia página.</p>
+      <ul class="tags"><li>Python</li><li>FastAPI</li><li>Flask</li><li>MongoDB</li><li>Docker</li></ul>
     </div>
   </dialog>
 </body>

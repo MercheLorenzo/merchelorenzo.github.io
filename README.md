@@ -7,8 +7,12 @@ Soy desarrolladora full stack y curso el Máster en Ingeniería Informática en 
 ## Proyectos
 
 - [MiGaraje](https://github.com/MercheLorenzo/MiGaraje) reúne gastos y revisiones de vehículos. Implementé despliegues blue-green y reversión automática en AWS.
+- [Cloud Bursting Lab](https://github.com/MercheLorenzo/CloudBurstingLab) simula picos de tráfico y compara el rendimiento de una nube privada con y sin capacidad adicional.
+- [TicketClaro](https://github.com/MercheLorenzo/TicketClaro) lee tickets de supermercado mediante OCR y calcula el gasto mensual.
+- [DSSShop](https://github.com/MercheLorenzo/DSSShop-Practica3) conecta una tienda Android con una API en Spring Boot y muestra los almacenes en un mapa.
 - **FacturaNube** permite generar facturas en PDF y enviarlas por correo desde una aplicación web.
 - **Smart Building** relaciona los datos de sensores IoT con las salas de un edificio para detectar necesidades de ventilación.
+- **TFG · Microservicios con Azure AI** integra traducción, análisis de sentimiento y descripción de imágenes en una interfaz web.
 
 ## Desarrollo
 
